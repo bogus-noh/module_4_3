@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh:*)",
+      "Bash(git:*)",
+      "Bash(dir:*)",
+      "Bash(.venvScriptspython.exe -m pip install -r requirements.txt)",
+      "Bash(\".venv/Scripts/python.exe\" -m pip install -r requirements.txt)",
+      "Bash(\".venv/Scripts/pip.exe\" install -r requirements.txt)",
+      "Bash(.venv/Scripts/python.exe -m ensurepip:*)",
+      "Bash(.venv/Scripts/python.exe -m pip install:*)",
+      "Bash(.venv/Scripts/python.exe:*)",
+      "Bash(.venvScriptspython.exe -m uvicorn app.main:app --reload --port 8000)",
+      "Bash(\".venv\\\\Scripts\\\\python.exe\" -m uvicorn app.main:app --reload --port 8000)",
+      "Bash(ping:*)",
+      "Bash(\".venv\\\\Scripts\\\\pip.exe\" install email-validator)",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(\"C:\\\\Users\\\\student\\\\Desktop\\\\Vibe Coding\\\\module_4\\\\backend\\\\.venv\\\\Scripts\\\\pip.exe\" install email-validator)",
+      "Bash(taskkill:*)",
+      "Bash(pkill:*)",
+      "Bash(.venvScriptspython.exe:*)"
+    ]
+  }
+}
